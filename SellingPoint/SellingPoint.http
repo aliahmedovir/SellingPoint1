@@ -1,0 +1,6 @@
+@SellingPoint_HostAddress = http://localhost:5121
+
+GET {{SellingPoint_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
